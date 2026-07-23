@@ -21,8 +21,8 @@ Cookly ermöglicht es, Rezepte aus verschiedenen Quellen an einem Ort zu sammeln
 ## Verfügbarkeit
 
 - Android (Google Play)
-- Website: https://cookly.app
+- Website: https://cookly-app.com
 
 ## Kontakt
 
-- Support: support@cookly.app
+- Support: aimpact.agency@gmail.com

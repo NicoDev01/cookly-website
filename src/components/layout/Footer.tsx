@@ -24,29 +24,36 @@ export function Footer() {
           </div>
 
           {/* Links */}
-          <div className="grid grid-cols-2 gap-8 lg:gap-16">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 lg:gap-16">
             <div>
               <h3 className="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wide">Produkt</h3>
               <ul className="flex flex-col gap-2.5">
-                <li><a href="#features" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Importieren</a></li>
-                <li><a href="#photo-feature" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Digitalisieren</a></li>
-                <li><a href="#ingredient-search" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Suchen</a></li>
-                <li><a href="#meal-planner" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Wochenplan</a></li>
-                <li><a href="#shopping-list" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Einkaufsliste</a></li>
-                <li><a href="#pricing" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Preise</a></li>
-                <li><a href="#faq" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">FAQ</a></li>
+                <li><a href="/#features" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Importieren</a></li>
+                <li><a href="/#photo-feature" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Digitalisieren</a></li>
+                <li><a href="/#ingredient-search" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Suchen</a></li>
+                <li><a href="/#meal-planner" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Wochenplan</a></li>
+                <li><a href="/#shopping-list" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Einkaufsliste</a></li>
+                <li><a href="/#pricing" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Preise</a></li>
+                <li><a href="/#faq" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">FAQ</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wide">Rechtliches</h3>
+              <ul className="flex flex-col gap-2.5">
+                <li><a href="/privacy" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Datenschutz</a></li>
+                <li><a href="/terms" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Nutzungsbedingungen</a></li>
               </ul>
             </div>
             <div>
               <h3 className="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wide">Kontakt</h3>
               <ul className="flex flex-col gap-2.5">
-                <li><a href="mailto:support@cookly.app" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">support@cookly.app</a></li>
+                <li><a href="mailto:aimpact.agency@gmail.com" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">aimpact.agency@gmail.com</a></li>
               </ul>
             </div>
           </div>
         </div>
 
-</div>
+      </div>
     </footer>
   );
 }

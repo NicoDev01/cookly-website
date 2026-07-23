@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cookly.app/sitemap.xml
+Sitemap: https://cookly-app.com/sitemap.xml

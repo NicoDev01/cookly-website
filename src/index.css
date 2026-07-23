@@ -193,3 +193,67 @@ h2 {
   font-size: clamp(2.4rem, 5.5vw, 5rem) !important;
   line-height: 1.1 !important;
 }
+
+.legal-content {
+  max-width: 48rem;
+}
+
+.legal-content h1 {
+  font-size: clamp(2rem, 6vw, 3.75rem) !important;
+  line-height: 1.08 !important;
+  letter-spacing: -0.035em;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.legal-content h2 {
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+  font-size: clamp(1.35rem, 3vw, 1.7rem) !important;
+  line-height: 1.25 !important;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.legal-content section:first-of-type h2 {
+  margin-top: 0;
+}
+
+.legal-content p,
+.legal-content li,
+.legal-content address {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #475569;
+}
+
+.legal-content p + p,
+.legal-content address + p {
+  margin-top: 1rem;
+}
+
+.legal-content ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+  list-style: disc;
+}
+
+.legal-content li + li {
+  margin-top: 0.5rem;
+}
+
+.legal-content address {
+  margin-top: 1rem;
+  font-style: normal;
+}
+
+.legal-content a {
+  color: #5f7f6b;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.legal-content a:hover {
+  color: #334d3c;
+}

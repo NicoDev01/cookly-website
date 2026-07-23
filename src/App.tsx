@@ -11,8 +11,9 @@ import { ShoppingList } from './components/sections/ShoppingList';
 import { Pricing } from './components/sections/Pricing';
 import { FAQ } from './components/sections/FAQ';
 import { DownloadCTA } from './components/sections/DownloadCTA';
+import { PrivacyPage, TermsPage } from './pages/LegalPages';
 
-export default function App() {
+function HomePage() {
   return (
     <div className="min-h-screen bg-white text-slate-900 font-sans selection:bg-brand/30">
       <Navbar />
@@ -28,8 +29,24 @@ export default function App() {
         <DownloadCTA />
       </main>
       <Footer />
+    </div>
+  );
+}
+
+function CurrentPage() {
+  const pathname = window.location.pathname.replace(/\/+$/, '') || '/';
+
+  if (pathname === '/privacy') return <PrivacyPage />;
+  if (pathname === '/terms') return <TermsPage />;
+  return <HomePage />;
+}
+
+export default function App() {
+  return (
+    <>
+      <CurrentPage />
       <Analytics />
       <SpeedInsights />
-    </div>
+    </>
   );
 }
