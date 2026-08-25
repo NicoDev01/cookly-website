@@ -40,6 +40,7 @@ export function Footer() {
             <div>
               <h3 className="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wide">Rechtliches</h3>
               <ul className="flex flex-col gap-2.5">
+                <li><a href="/impressum" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Impressum</a></li>
                 <li><a href="/privacy" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Datenschutz</a></li>
                 <li><a href="/terms" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Nutzungsbedingungen</a></li>
               </ul>

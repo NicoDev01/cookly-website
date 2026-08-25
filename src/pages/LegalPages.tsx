@@ -4,14 +4,17 @@ import { Footer } from '../components/layout/Footer';
 const SITE_URL = 'https://cookly-app.com';
 const PUBLICATION_DATE = '24. Juli 2026';
 
+type LegalPath = '/privacy' | '/terms' | '/impressum';
+
 type LegalLayoutProps = {
   title: string;
   description: string;
-  path: '/privacy' | '/terms';
+  path: LegalPath;
+  stand?: string;
   children: ReactNode;
 };
 
-function LegalLayout({ title, description, path, children }: LegalLayoutProps) {
+function LegalLayout({ title, description, path, stand, children }: LegalLayoutProps) {
   useEffect(() => {
     const canonicalUrl = `${SITE_URL}${path}`;
     document.title = `${title} | Cookly`;
@@ -58,7 +61,7 @@ function LegalLayout({ title, description, path, children }: LegalLayoutProps) {
               Rechtliche Informationen
             </p>
             <h1>{title}</h1>
-            <p className="mt-4 text-sm text-slate-500">Stand: {PUBLICATION_DATE}</p>
+            <p className="mt-4 text-sm text-slate-500">Stand: {stand ?? PUBLICATION_DATE}</p>
           </header>
           {children}
         </article>
@@ -82,10 +85,15 @@ export function PrivacyPage() {
           Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit Cookly ist:
         </p>
         <address>
-          aimpact agency GmbH
+          aimpact agency
           <br />
-          E-Mail:{' '}
-          <a href="mailto:aimpact.agency@gmail.com">aimpact.agency@gmail.com</a>
+          Inhaber: Nicolas Guerrero Tello
+          <br />
+          Meyerstraße 216
+          <br />
+          28201 Bremen
+          <br />
+          Deutschland
         </address>
       </section>
 
@@ -342,10 +350,15 @@ export function TermsPage() {
           der damit verbundenen kostenlosen und kostenpflichtigen Leistungen.
         </p>
         <address>
-          Anbieter: aimpact agency GmbH
+          Anbieter: aimpact agency
           <br />
-          E-Mail:{' '}
-          <a href="mailto:aimpact.agency@gmail.com">aimpact.agency@gmail.com</a>
+          Inhaber: Nicolas Guerrero Tello
+          <br />
+          Meyerstraße 216
+          <br />
+          28201 Bremen
+          <br />
+          Deutschland
         </address>
         <p>
           Abweichende Bedingungen von Nutzerinnen und Nutzern gelten nur, wenn wir ihnen
@@ -570,6 +583,93 @@ export function TermsPage() {
           Fragen zu diesen Nutzungsbedingungen kannst du an{' '}
           <a href="mailto:aimpact.agency@gmail.com">aimpact.agency@gmail.com</a> richten. Die
           aktuelle Fassung ist unter <a href={`${SITE_URL}/terms`}>{SITE_URL}/terms</a> abrufbar.
+        </p>
+      </section>
+    </LegalLayout>
+  );
+}
+
+export function ImpressumPage() {
+  return (
+    <LegalLayout
+      title="Impressum"
+      description="Anbieterkennzeichnung und Kontaktdaten gemäß § 5 DDG für die Cookly-Website und die Cookly-App."
+      path="/impressum"
+      stand="25. August 2026"
+    >
+      <section>
+        <h2>Angaben gemäß § 5 DDG</h2>
+        <address>
+          aimpact agency
+          <br />
+          Inhaber: Nicolas Guerrero Tello
+          <br />
+          Meyerstraße 216
+          <br />
+          28201 Bremen
+          <br />
+          Deutschland
+        </address>
+      </section>
+
+      <section>
+        <h2>Kontakt</h2>
+        <p>
+          E-Mail:{' '}
+          <a href="mailto:aimpact.agency@gmail.com">aimpact.agency@gmail.com</a>
+        </p>
+      </section>
+
+      <section>
+        <h2>Umsatzsteuer</h2>
+        <p>Gemäß § 19 Abs. 1 UStG wird keine Umsatzsteuer ausgewiesen.</p>
+      </section>
+
+      <section>
+        <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+        <address>
+          Nicolas Guerrero Tello
+          <br />
+          Meyerstraße 216
+          <br />
+          28201 Bremen
+        </address>
+      </section>
+
+      <section>
+        <h2>EU-Streitschlichtung</h2>
+        <p>
+          Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung bereit:{' '}
+          <a
+            href="https://ec.europa.eu/consumers/odr/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://ec.europa.eu/consumers/odr/
+          </a>
+          . Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer
+          Verbraucherschlichtungsstelle teilzunehmen.
+        </p>
+      </section>
+
+      <section>
+        <h2>Haftung für Inhalte</h2>
+        <p>
+          Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen
+          Gesetzen verantwortlich. Wir sind jedoch nicht verpflichtet, übermittelte oder
+          gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf
+          eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der
+          Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt.
+        </p>
+      </section>
+
+      <section>
+        <h2>Haftung für Links</h2>
+        <p>
+          Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen
+          Einfluss haben. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter
+          oder Betreiber der Seiten verantwortlich. Rechtswidrige Inhalte waren zum Zeitpunkt der
+          Verlinkung nicht erkennbar.
         </p>
       </section>
     </LegalLayout>

@@ -11,7 +11,7 @@ import { ShoppingList } from './components/sections/ShoppingList';
 import { Pricing } from './components/sections/Pricing';
 import { FAQ } from './components/sections/FAQ';
 import { DownloadCTA } from './components/sections/DownloadCTA';
-import { PrivacyPage, TermsPage } from './pages/LegalPages';
+import { PrivacyPage, TermsPage, ImpressumPage } from './pages/LegalPages';
 
 function HomePage() {
   return (
@@ -38,6 +38,7 @@ function CurrentPage() {
 
   if (pathname === '/privacy') return <PrivacyPage />;
   if (pathname === '/terms') return <TermsPage />;
+  if (pathname === '/impressum') return <ImpressumPage />;
   return <HomePage />;
 }
 
