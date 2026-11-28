@@ -1,26 +1,27 @@
 # Cookly
 
-> Cookly ist eine Rezept-Management-App für Android. Nutzer können Rezepte von Instagram, Facebook, TikTok, Websites, Fotos und Kochbüchern importieren, organisieren und verwalten.
+> Cookly ist eine KI-Rezept-App für iOS (Android Coming Soon). Nutzer können Rezepte von Instagram, TikTok, Facebook, Websites, Fotos und Kochbüchern importieren, organisieren und verwalten.
 
 ## Produkt
 
 Cookly ermöglicht es, Rezepte aus verschiedenen Quellen an einem Ort zu sammeln:
 
-- **Import**: Rezepte per Share-Funktion von Instagram, Facebook, TikTok und beliebigen Rezept-Websites importieren
-- **Foto-Scan**: Rezepte aus Kochbüchern oder handschriftlichen Karten per KI-Foto-Scan digitalisieren
-- **Zutatensuche**: Rezepte anhand vorhandener Zutaten finden
-- **Wochenplaner**: Mahlzeiten für die Woche planen
-- **Einkaufsliste**: Automatisch kategorisierte Einkaufslisten aus Rezepten erstellen
-- **Sammlungen**: Rezepte in eigenen Sammlungen organisieren
+- **Import**: Rezepte per Share-Funktion von Instagram, TikTok, Facebook und beliebigen Rezept-Websites importieren
+- **KI-Foto-Scan**: Rezepte aus Kochbüchern, Zeitschriften oder handschriftlichen Karten digitalisieren (auch mehrere Seiten pro Rezept)
+- **Zutatensuche**: Rezepte anhand vorhandener Zutaten, Kategorien oder Titel finden
+- **Kochmodus & Portionen-Umrechner**: Schritt-für-Schritt-Ansicht mit Timern und automatischer Mengenanpassung
+- **Wochenplaner**: Mahlzeiten für die Woche planen und Favoriten verwalten
+- **Einkaufsliste**: Automatisch kategorisierte Einkaufslisten direkt aus Rezepten oder dem Wochenplan erstellen
 
 ## Preise
 
-- **Basic (kostenlos)**: Bis zu 100 Rezepte, 100 Imports, 100 KI-Foto-Scans, unbegrenzt Wochenpläne und Einkaufslisten
-- **Premium (3,99 €/Monat oder 34,99 €/Jahr)**: Unbegrenzt Rezepte, Imports und KI-Scans
+- **Free (kostenlos)**: Unbegrenzt eigene Rezepte, 60 Social-Media- & Website-Imports, 60 KI-Foto-Scans, unbegrenzt Kategorien, Wochenpläne & Einkaufslisten, Kochmodus & Portionen-Umrechner
+- **Pro (2,99 €/Monat oder 24,99 €/Jahr)**: Unbegrenzt Social-Media- & Website-Imports sowie unbegrenzt KI-Foto-Scans, jederzeit kündbar
 
 ## Verfügbarkeit
 
-- Android (Google Play)
+- iOS (Apple App Store): https://apps.apple.com/de/app/id6809963985
+- Android (Google Play): Coming Soon
 - Website: https://cookly-app.com
 
 ## Kontakt

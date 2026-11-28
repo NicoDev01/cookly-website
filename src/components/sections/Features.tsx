@@ -4,7 +4,7 @@ const steps = [
   {
     number: "1",
     title: "Öffne dein Rezept",
-    description: "Egal ob auf Instagram, Facebook oder im Web.",
+    description: "Egal ob auf Instagram, TikTok, Facebook oder im Web.",
   },
   {
     number: "2",

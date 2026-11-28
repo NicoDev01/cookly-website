@@ -1,3 +1,5 @@
+import { StoreBadges } from '../ui/store-badges';
+
 export function Footer() {
   return (
     <footer className="bg-white border-t border-slate-100">
@@ -12,15 +14,7 @@ export function Footer() {
             <p className="text-slate-600 text-sm leading-relaxed">
               Alle deine Rezepte. Ein Ort. Importiere, organisiere und teile deine Lieblingsrezepte
             </p>
-            <a href="#" className="inline-block mt-2 hover:opacity-90 transition-opacity self-start">
-              <img
-                src="/GetItOnGooglePlay.png"
-                alt="Jetzt bei Google Play"
-                className="h-10 w-auto"
-                width="478"
-                height="142"
-              />
-            </a>
+            <StoreBadges align="start" size="compact" className="mt-2 !justify-start" />
           </div>
 
           {/* Links */}
@@ -28,9 +22,7 @@ export function Footer() {
             <div>
               <h3 className="font-bold text-slate-900 mb-4 text-sm uppercase tracking-wide">Produkt</h3>
               <ul className="flex flex-col gap-2.5">
-                <li><a href="/#features" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Importieren</a></li>
-                <li><a href="/#photo-feature" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Digitalisieren</a></li>
-                <li><a href="/#ingredient-search" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Suchen</a></li>
+                <li><a href="/#features" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Features</a></li>
                 <li><a href="/#meal-planner" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Wochenplan</a></li>
                 <li><a href="/#shopping-list" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Einkaufsliste</a></li>
                 <li><a href="/#pricing" className="text-slate-600 hover:text-slate-900 transition-colors text-sm">Preise</a></li>

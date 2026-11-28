@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { StoreBadges } from '../ui/store-badges';
 
 export function DownloadCTA() {
   return (
@@ -22,19 +23,8 @@ export function DownloadCTA() {
             Starte jetzt und entdecke, wie einfach ein Kochbuch sein kann. 
           </p>
 
-          {/* Google Play Badge */}
-          <div className="flex justify-center">
-            <a href="#">
-              <img
-                src="/GetItOnGooglePlay.png"
-                alt="Jetzt bei Google Play"
-                style={{ height: 'clamp(3rem, 4vw, 4rem)' }}
-                className="w-auto hover:opacity-90 transition-opacity"
-                width="478"
-                height="142"
-              />
-            </a>
-          </div>
+          {/* Store Badges */}
+          <StoreBadges align="center" />
         </motion.div>
 
       </div>

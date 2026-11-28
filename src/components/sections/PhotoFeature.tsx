@@ -4,7 +4,7 @@ const features = [
   {
     icon: "camera",
     title: "Rezepte fotografieren",
-    description: "Fotografiere deine Lieblingsrezepte aus Büchern, handschriftlichen Rezeptkarten oder Magazine.",
+    description: "Fotografiere deine Lieblingsrezepte aus Büchern, handschriftlichen Rezeptkarten oder Magazinen.",
   },
   {
     icon: "text",
@@ -39,7 +39,7 @@ export function PhotoFeature() {
           </h2>
 
           <p className="text-slate-600 mb-8 max-w-xl" style={{ fontSize: 'clamp(1.1rem, 1.8vw, 1.25rem)' }}>
-            Egal ob aus Kochbüchern, handschriftlichen Rezeptkarten oder Magazine -
+            Egal ob aus Kochbüchern, handschriftlichen Rezeptkarten oder Magazinen -
             mit Cookly werden alle deine analogen Rezepte digital erfasst.
           </p>
 

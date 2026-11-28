@@ -1,5 +1,6 @@
 import { motion } from 'motion/react';
 import { TextLoop } from '../ui/text-loop';
+import { StoreBadges } from '../ui/store-badges';
 
 export function Hero() {
   return (
@@ -23,7 +24,7 @@ export function Hero() {
             className="font-medium mb-8 leading-relaxed"
             style={{ fontSize: 'clamp(1rem, 1.8vw, 1.4rem)' }}
           >
-            Importiere all deine lieblingsrezepte. <br />
+            Importiere all deine Lieblingsrezepte. <br />
             <TextLoop className="text-brand font-bold">
               <span>Instagram</span>
               <span>Facebook</span>
@@ -37,18 +38,7 @@ export function Hero() {
             Kostenlos!
           </p>
 
-          <div className="flex items-center justify-center lg:justify-start">
-            <a href="#" className="hover:scale-105 transition-transform inline-block">
-              <img
-                src="/GetItOnGooglePlay.png"
-                alt="Get it on Google Play"
-                style={{ height: 'clamp(3rem, 4vw, 4rem)' }}
-                className="w-auto"
-                width="478"
-                height="142"
-              />
-            </a>
-          </div>
+          <StoreBadges align="start" />
         </motion.div>
 
         {/* Promo Image */}

@@ -1,12 +1,11 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { ChevronDown } from 'lucide-react';
-import { Card } from '@/components/ui/card';
 
 const faqs = [
   {
     question: "Ist Cookly wirklich kostenlos?",
-    answer: "Ja, der Basic-Plan ist dauerhaft kostenlos. Du kannst bis zu 100 Rezepte erstellen, 100 Links importieren und 100 KI-Foto-Scans nutzen – ohne Kreditkarte.",
+    answer: "Ja, der Free-Plan ist dauerhaft kostenlos. Du kannst unbegrenzt eigene Rezepte erstellen sowie 60 Social-Media- & Website-Imports und 60 KI-Foto-Scans nutzen – ganz ohne Kreditkarte.",
   },
   {
     question: "Welche Quellen kann ich importieren?",
@@ -18,15 +17,15 @@ const faqs = [
   },
   {
     question: "Auf welchen Geräten läuft Cookly?",
-    answer: "Cookly ist für Android verfügbar und kann über Google Play kostenlos heruntergeladen werden.",
+    answer: "Cookly ist ab sofort für iOS im Apple App Store kostenlos verfügbar. Die Android-Version für Google Play folgt in Kürze (Coming Soon).",
   },
   {
-    question: "Wie kündige ich Premium?",
-    answer: "Premium kann jederzeit über den Google Play Store gekündigt werden. Es gibt keine Mindestlaufzeit.",
+    question: "Wie kündige ich Pro?",
+    answer: "Cookly Pro kann jederzeit direkt über die Abo-Einstellungen deines App Store Accounts gekündigt werden. Es gibt keine Mindestlaufzeit.",
   },
   {
     question: "Wie funktioniert der KI-Foto-Scan?",
-    answer: "Mache ein Foto deines Rezepts – aus einem Kochbuch, einer Zeitschrift oder einer handgeschriebenen Karte. Cookly erkennt den Text automatisch und wandelt ihn in ein strukturiertes digitales Rezept um.",
+    answer: "Mache ein Foto deines Rezepts – aus einem Kochbuch, einer Zeitschrift oder einer handgeschriebenen Karte (auch mehrere Seiten pro Rezept). Cookly erkennt den Text automatisch und wandelt ihn in ein strukturiertes digitales Rezept um.",
   },
 ];
 
@@ -54,7 +53,7 @@ export function FAQ() {
         </motion.div>
 
         {/* Accordion */}
-        <ul className="max-w-2xl mx-auto space-y-3">
+        <ul className="max-w-2xl mx-auto space-y-2.5">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
@@ -65,22 +64,22 @@ export function FAQ() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.4, delay: index * 0.07, ease: [0.16, 1, 0.3, 1] }}
               >
-                <Card className="overflow-hidden border-slate-200/80 bg-white transition-all hover:border-brand/50 hover:shadow-md">
+                <div className="overflow-hidden rounded-2xl border border-slate-200/80 bg-white transition-all hover:border-brand/50 hover:shadow-sm">
                   <button
                     type="button"
                     id={`faq-btn-${index}`}
                     aria-expanded={isOpen}
                     aria-controls={`faq-panel-${index}`}
                     onClick={() => setOpenIndex(prev => prev === index ? null : index)}
-                    className="flex w-full items-center justify-between p-5 text-left hover:bg-slate-50/60 transition-colors"
+                    className="flex w-full items-center justify-between px-5 py-3.5 text-left hover:bg-slate-50/60 transition-colors cursor-pointer"
                   >
-                    <span className="pr-4 font-semibold text-slate-900 md:text-lg">
+                    <span className="pr-4 font-semibold text-slate-900 text-base md:text-[1.05rem]">
                       {faq.question}
                     </span>
                     <motion.div
                       animate={{ rotate: isOpen ? 180 : 0 }}
                       transition={{ duration: 0.3, ease: 'easeInOut' }}
-                      className="flex-shrink-0 w-8 h-8 rounded-full bg-brand/10 flex items-center justify-center text-brand"
+                      className="flex-shrink-0 w-7 h-7 rounded-full bg-brand/10 flex items-center justify-center text-brand"
                     >
                       <ChevronDown className="h-4 w-4" />
                     </motion.div>
@@ -98,15 +97,15 @@ export function FAQ() {
                         transition={{ duration: 0.3, ease: 'easeInOut' }}
                         className="overflow-hidden"
                       >
-                        <div className="border-t border-slate-100 px-5 py-4">
-                          <p className="text-slate-600 leading-relaxed" style={{ fontSize: 'clamp(1rem, 1.4vw, 1.1rem)' }}>
+                        <div className="border-t border-slate-100 px-5 py-3.5">
+                          <p className="text-slate-600 text-sm md:text-base leading-relaxed">
                             {faq.answer}
                           </p>
                         </div>
                       </motion.div>
                     )}
                   </AnimatePresence>
-                </Card>
+                </div>
               </motion.li>
             );
           })}
