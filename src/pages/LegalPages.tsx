@@ -78,6 +78,7 @@ export function PrivacyPage() {
       title="Datenschutzerklärung"
       description="Informationen zum Datenschutz bei der Nutzung der Cookly-Website und der Cookly-App."
       path="/privacy"
+      stand="2. Dezember 2026"
     >
       <section>
         <h2>1. Verantwortlicher</h2>
@@ -231,13 +232,21 @@ export function PrivacyPage() {
       </section>
 
       <section>
-        <h2>10. Benachrichtigungen</h2>
+        <h2>10. Benachrichtigungen und E-Mails</h2>
         <p>
           Wenn du Benachrichtigungen aktivierst, verarbeiten wir deine Einstellung, technische
           Geräte- beziehungsweise Push-Kennungen und die für die Zustellung erforderlichen
           Informationen. Die Aktivierung ist freiwillig und kann in der App oder in den
           Systemeinstellungen des Geräts widerrufen werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit.
           a DSGVO.
+        </p>
+        <p>
+          Wir senden dir E-Mails zu deinem Konto, etwa einen Code zum Zurücksetzen des Passworts,
+          eine Willkommensmail und einen Hinweis, wenn ein kostenloses Kontingent aufgebraucht
+          ist. Dafür nutzen wir deine E-Mail-Adresse und deinen Vornamen. Der Versand erfolgt über
+          Resend, eingehende Mails an hallo@cookly-app.com leiten wir über ImprovMX an unser
+          Postfach weiter. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b und f DSGVO. Werbe-Mails
+          senden wir nur mit deiner Einwilligung.
         </p>
       </section>
 
@@ -262,7 +271,7 @@ export function PrivacyPage() {
         <p>
           Daten erhalten nur Personen und Dienstleister, die sie für die beschriebenen Zwecke
           benötigen. Dazu zählen insbesondere Hosting-, Datenbank-, Authentifizierungs-, Analyse-,
-          Fehlerdiagnose-, KI-, Import-, Benachrichtigungs- und Zahlungsdienstleister.
+          Fehlerdiagnose-, KI-, Import-, Benachrichtigungs-, E-Mail- und Zahlungsdienstleister.
         </p>
         <p>
           Mehrere dieser Anbieter haben ihren Sitz in den USA oder verarbeiten Daten dort. Soweit
@@ -329,7 +338,7 @@ export function PrivacyPage() {
         <h2>17. Kontakt</h2>
         <p>
           Fragen zum Datenschutz und Anfragen zur Ausübung deiner Rechte kannst du an{' '}
-          <a href="mailto:aimpact.agency@gmail.com">aimpact.agency@gmail.com</a> richten.
+          <a href="mailto:hallo@cookly-app.com">hallo@cookly-app.com</a> richten.
         </p>
       </section>
     </LegalLayout>
