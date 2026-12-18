@@ -11,7 +11,7 @@
 
 ---
 
-Marketing landing page for **Cookly** – the Android recipe management app available on Google Play.
+**Cookly** helps you save recipes from videos, websites and photos. Available on [iPhone](https://apps.apple.com/de/app/id6809963985). The Android version is in testing.
 
 ## Tech Stack
 
@@ -36,14 +36,14 @@ Marketing landing page for **Cookly** – the Android recipe management app avai
 
 ## Sections
 
-1. **Hero** – Headline, animated import sources, Google Play CTA
+1. **Hero** – Headline, animated import sources, App Store link and Google Play coming-soon badge
 2. **Features** – 3-step social import guide (Instagram, TikTok, Facebook, ...)
 3. **Photo Feature** – Photo-to-recipe via OCR/AI
 4. **Ingredient Search** – Find recipes by available ingredients
 5. **Meal Planner** – Weekly planning & favorites
 6. **Shopping List** – Auto-categorized grocery lists
 7. **Pricing** – Basic (free) vs. Premium (3,99 €/mo · 34,99 €/yr)
-8. **Download CTA** – Final Google Play download prompt
+8. **Download CTA** – Final App Store download prompt
 
 ## Getting Started
 
