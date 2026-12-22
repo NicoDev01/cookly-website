@@ -5,7 +5,7 @@ import { ChevronDown } from 'lucide-react';
 const faqs = [
   {
     question: "Ist Cookly wirklich kostenlos?",
-    answer: "Ja, der Free-Plan ist dauerhaft kostenlos. Du kannst unbegrenzt eigene Rezepte erstellen sowie 60 Social-Media- & Website-Imports und 60 KI-Foto-Scans nutzen – ganz ohne Kreditkarte.",
+    answer: "Ja. Eigene Rezepte und Bilder bleiben kostenlos. Mit einem neuen Konto kannst du insgesamt 30 Rezepte aus Social Media, von Websites oder aus Fotos importieren. Deine gespeicherten Rezepte bleiben auch danach verfügbar.",
   },
   {
     question: "Welche Quellen kann ich importieren?",

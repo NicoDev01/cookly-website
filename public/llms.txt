@@ -15,7 +15,7 @@ Cookly ermöglicht es, Rezepte aus verschiedenen Quellen an einem Ort zu sammeln
 
 ## Preise
 
-- **Free (kostenlos)**: Unbegrenzt eigene Rezepte, 60 Social-Media- & Website-Imports, 60 KI-Foto-Scans, unbegrenzt Kategorien, Wochenpläne & Einkaufslisten, Kochmodus & Portionen-Umrechner
+- **Free (kostenlos)**: Unbegrenzt eigene Rezepte, 30 Rezeptimporte zum Start (Social Media, Websites und Foto-Scans zusammen), unbegrenzt Kategorien, Wochenpläne & Einkaufslisten, Kochmodus & Portionen-Umrechner
 - **Pro (2,99 €/Monat oder 24,99 €/Jahr)**: Unbegrenzt Social-Media- & Website-Imports sowie unbegrenzt KI-Foto-Scans, jederzeit kündbar
 
 ## Verfügbarkeit

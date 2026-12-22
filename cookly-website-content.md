@@ -283,9 +283,8 @@ Unbegrenzte Rezepte, KI-Power und nahtlose Planung.
 **Preis:** Kostenlos
 **Features:**
 ```
-✔  Rezepte speichern (bis zum kostenlosen Limit)
-✔  KI-Foto-Scan (bis zum kostenlosen Limit)
-✔  Import von Instagram, Facebook & Websites (bis zum Limit)
+✔  Unbegrenzt eigene Rezepte und Bilder speichern
+✔  30 Rezeptimporte zum Start für Social Media, Websites und Fotos zusammen
 ✔  Wochenplaner
 ✔  Einkaufsliste
 ✔  Favoriten
@@ -353,8 +352,7 @@ Funktioniert Cookly auch ohne Internet?
   Neue Rezepte hinzufügen oder synchronisieren erfordert eine Verbindung.
 
 Kann ich Cookly kostenlos nutzen?
-→ Ja! Der Free-Plan ist dauerhaft kostenlos.
-  Mit Cookly Pro hebst du alle Limitierungen auf.
+→ Ja. Eigene Rezepte und Bilder bleiben kostenlos. Mit einem neuen Konto kannst du insgesamt 30 Rezepte aus Social Media, von Websites oder aus Fotos importieren. Deine gespeicherten Rezepte bleiben auch danach verfügbar.
 
 Auf welchen Geräten läuft Cookly?
 → Cookly ist als App für iOS (iPhone/iPad) und Android erhältlich.
@@ -446,7 +444,7 @@ SMARTER PLANEN
 • Plan teilen per WhatsApp, iMessage oder E-Mail
 
 COOKLY PRO — FÜR LEIDENSCHAFTLICHE KÖCHE
-Unlimitierte Rezepte, unbegrenzte KI-Scans und Import-Importe.
+Unbegrenzt Rezepte aus Social Media, Websites und Fotos importieren.
 Ab €2,99/Monat oder €24,99/Jahr.
 
 Datenschutz: Deine Daten werden verschlüsselt und nicht an Dritte weitergegeben.

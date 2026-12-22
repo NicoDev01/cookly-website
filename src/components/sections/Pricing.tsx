@@ -3,8 +3,7 @@ import { motion } from 'motion/react';
 
 const freeFeatures = [
   { text: "Unbegrenzt eigene Rezepte erstellen" },
-  { text: "60 Social-Media- & Website-Imports" },
-  { text: "60 KI-Foto-Scans" },
+  { text: "30 Rezeptimporte zum Start für Social Media, Websites und Fotos zusammen" },
   { text: "Unbegrenzt Kategorien & Favoriten" },
   { text: "Unbegrenzt Wochenpläne & Einkaufslisten" },
   { text: "Kochmodus & Portionen-Umrechner" },
